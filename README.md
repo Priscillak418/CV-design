@@ -1,1 +1,1 @@
-## A simple CV designed by HTML and CSS
+## A simple CV designed with HTML and CSS
